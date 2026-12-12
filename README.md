@@ -61,7 +61,7 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Hussain-Fazle&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Hussain-Fazle&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hussain-Fazle&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com?user=Hussain-Fazle&theme=tokyonight&hide_border=true" alt="GitHub streak" />
