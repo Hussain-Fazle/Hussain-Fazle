@@ -15,45 +15,41 @@
 
 ---
 
-## 🧑‍💻 About me
+<p align="center">
+  <img src="./assets/whoami.svg" alt="01 WHOAMI: full-stack developer, Laravel, Next.js, Node.js" width="100%" />
+</p>
 
-- 💼 **Laravel Developer** at SR Infotech Solutions, Hyderabad (2+ years in full stack web development)
-- 🌍 Built and launched a **live taxi-booking platform for a UK client** as a freelancer
-- 🏗️ Main developer on **3 live travel websites**: Next.js frontends, custom CMSs, REST APIs and role-based back-offices
-- 🔐 I like building the parts that keep a business running: **admin dashboards, RBAC, booking flows and APIs**
-- 🌱 Currently learning: **Pest testing, Redis & queues, advanced Next.js**
-- 📍 Hyderabad, India · Open to **remote, onsite and Gulf/abroad** roles
+<p align="center">
+  <img src="./assets/system-map.svg" alt="02 SYSTEM MAP: all projects connected to one build pipeline" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./assets/projects.svg" alt="03 PROJECTS: Low Cost Cruises, Johnson Holidays, GadgetFixer, Croydon Car, Plenty Holidays" width="100%" />
+</p>
+
+<p align="center">
+  <b>Project showcases</b> (client code is private):<br/>
+  <a href="https://github.com/Hussain-Fazle/LowCostCruises-Showcase">🚢 Low Cost Cruises</a> ·
+  <a href="https://github.com/Hussain-Fazle/JohnsonHolidays-Showcase">🏝️ Johnson Holidays</a>
+</p>
 
 ---
 
 ## 🛠️ Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,nextjs,react,js,html,css,tailwind,bootstrap&perline=9" alt="Frontend and backend skills" />
+  <img src="https://skillicons.dev/icons?i=php,laravel,nextjs,react,nodejs,express,js,html,css,tailwind,bootstrap&perline=11" alt="Frontend and backend skills" />
   <br/>
   <img src="https://skillicons.dev/icons?i=mysql,git,github,cloudflare,java,python,vscode,postman&perline=8" alt="Database and tools" />
 </p>
 
 | Area | Skills |
 | --- | --- |
-| **Backend** | PHP 8, Laravel, Eloquent, REST APIs, custom CMS, role-based access control, authentication |
+| **Backend** | PHP 8, Laravel, Node.js, Express, Eloquent, REST APIs, custom CMS, role-based access control, authentication |
 | **Frontend** | Next.js, React, JavaScript, Blade, Tailwind CSS, Bootstrap, responsive UI |
 | **Database** | MySQL |
 | **DevOps** | Git, GitHub, cPanel/WHM, Cloudflare, VPS with CI/CD |
 | **Extras** | Technical SEO, Stripe / Trust Payments integration, Java (DSA), ML basics |
-
----
-
-## 🚀 Featured work
-
-| Project | What I built | Stack |
-| --- | --- | --- |
-| 🚢 **[Low Cost Cruises](https://github.com/Hussain-Fazle/LowCostCruises-Showcase)** | Complete Next.js frontend, the whole CMS, and the REST APIs that power it | Next.js · REST API · CMS |
-| 🏝️ **[Johnson Holidays](https://github.com/Hussain-Fazle/JohnsonHolidays-Showcase)** | Frontend plus a back-office dashboard with custom RBAC for Sales, Admin and Support teams | Laravel · Bootstrap · MySQL |
-| 🌴 **Plenty Holidays** | Responsive frontend, deal pages and reusable UI components | Laravel · Bootstrap |
-| 🚕 **Croydon Car (UK)** | Freelance, end to end: booking engine, fare rules, CRM and operations dashboard | Laravel · MySQL · Bootstrap |
-
-> 🔒 Client code is private. Click a project name to open its showcase: features, screenshots, architecture and my role.
 
 ---
 
@@ -65,7 +61,6 @@
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hussain-Fazle&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com?user=Hussain-Fazle&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
 
 </div>
 
