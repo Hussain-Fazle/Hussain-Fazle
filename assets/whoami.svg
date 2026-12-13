@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="370" viewBox="0 0 900 370" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">
+<style></style>
+<rect width="100%" height="100%" rx="10" fill="#0d1117"/>
+<text x="36" y="62" font-size="46" font-weight="700" fill="#e6edf3">01</text>
+<text x="108" y="48" font-size="13" letter-spacing="5" fill="#e6edf3">WHOAMI</text>
+<line x1="270" y1="44" x2="710" y2="44" stroke="#8b949e" stroke-width="1"/>
+<text x="864" y="48" font-size="11" fill="#e6edf3" text-anchor="end">~/01-whoami</text>
+<text x="36" y="120" font-size="15" fill="#e6edf3">full-stack developer · 2+ years · Hyderabad, India.</text>
+<text x="36" y="146" font-size="15" fill="#e6edf3">building booking platforms, CMSs and back-offices — Laravel · Next.js · Node.js.</text>
+<text x="36" y="172" font-size="15" fill="#e6edf3">drawn to software that runs real businesses: clean dashboards, roles, fast APIs.</text>
+<line x1="36" y1="208" x2="864" y2="208" stroke="#8b949e"/>
+<text x="36" y="240" font-size="11" letter-spacing="2.5" fill="#8b949e">FOCUS</text><text x="140" y="240" font-size="14" fill="#e6edf3">Laravel back-offices · Next.js frontends · REST APIs · RBAC</text>
+<text x="36" y="270" font-size="11" letter-spacing="2.5" fill="#8b949e">NOW</text><text x="140" y="270" font-size="14" fill="#e6edf3">building GadgetFixer — Next.js + Node.js / Express</text>
+<text x="36" y="300" font-size="11" letter-spacing="2.5" fill="#8b949e">WORK</text><text x="140" y="300" font-size="14" fill="#e6edf3">Laravel Developer @ SR Infotech Solutions · UK freelance</text>
+<text x="36" y="330" font-size="11" letter-spacing="2.5" fill="#8b949e">STATUS</text><text x="140" y="330" font-size="14" fill="#e6edf3">open to remote · onsite · Gulf / abroad · contract</text>
+</svg>
