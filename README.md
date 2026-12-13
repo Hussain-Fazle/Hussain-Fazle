@@ -48,12 +48,12 @@
 
 | Project | What I built | Stack |
 | --- | --- | --- |
-| 🚢 **Low Cost Cruises** | Complete Next.js frontend, the whole CMS, and the REST APIs that power it | Next.js · REST API · CMS |
-| 🏝️ **Johnson Holidays** | Frontend plus a back-office dashboard with custom RBAC for Sales, Admin and Support teams | Laravel · Bootstrap · MySQL |
+| 🚢 **[Low Cost Cruises](https://github.com/Hussain-Fazle/LowCostCruises-Showcase)** | Complete Next.js frontend, the whole CMS, and the REST APIs that power it | Next.js · REST API · CMS |
+| 🏝️ **[Johnson Holidays](https://github.com/Hussain-Fazle/JohnsonHolidays-Showcase)** | Frontend plus a back-office dashboard with custom RBAC for Sales, Admin and Support teams | Laravel · Bootstrap · MySQL |
 | 🌴 **Plenty Holidays** | Responsive frontend, deal pages and reusable UI components | Laravel · Bootstrap |
 | 🚕 **Croydon Car (UK)** | Freelance, end to end: booking engine, fare rules, CRM and operations dashboard | Laravel · MySQL · Bootstrap |
 
-> Client code is private. Public projects are pinned below.
+> 🔒 Client code is private. Click a project name to open its showcase: features, screenshots, architecture and my role.
 
 ---
 
